@@ -1,0 +1,102 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "radio alexis",
+      "intents": [
+        {
+          "name": "PlayMusicIntent",
+          "slots": [],
+          "samples": [
+            "reproduce mi música",
+            "pon música",
+            "toca música",
+            "reproducir",
+            "música",
+            "empieza"
+          ]
+        },
+        {
+          "name": "PlayRandomIntent",
+          "slots": [],
+          "samples": [
+            "modo aleatorio",
+            "mezclar canciones",
+            "aleatorio",
+            "shuffle",
+            "pon música aleatoria",
+            "mezcla la música",
+            "canciones aleatorias"
+          ]
+        },
+        {
+          "name": "RepeatSongIntent",
+          "slots": [],
+          "samples": [
+            "repetir esta canción",
+            "repite esta canción",
+            "modo repetir",
+            "repite",
+            "pon esta canción en bucle",
+            "bucle"
+          ]
+        },
+        {
+          "name": "StopRepeatIntent",
+          "slots": [],
+          "samples": [
+            "desactivar repetir",
+            "quita el bucle",
+            "detén el bucle",
+            "sin repetir"
+          ]
+        },
+        {
+          "name": "PlaySongByNameIntent",
+          "slots": [
+            {
+              "name": "cancion",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "pon {cancion}",
+            "toca {cancion}",
+            "reproduce {cancion}",
+            "quiero escuchar {cancion}",
+            "ponme {cancion}",
+            "busca {cancion}"
+          ]
+        },
+        {
+          "name": "AMAZON.ResumeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PauseIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NextIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PreviousIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        }
+      ],
+      "types": []
+    }
+  }
+}
